@@ -1,4 +1,4 @@
-# AKSLU-PyQt5.QtWidgets-Mystat-main2
+#PyQt5.QtWidgets-Mystat-main2
 
 выполнению и просроченных заданий.
 
